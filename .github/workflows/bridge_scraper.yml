@@ -48,6 +48,7 @@ jobs:
           mode: wireguard
 
       - name: Generate fast exit list
+        continue-on-error: true
         run: |
           python scripts/generate_fast_exits.py --output-dir exits --limit 100
 

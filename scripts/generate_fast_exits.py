@@ -7,8 +7,11 @@ Outputs (in --output-dir, default: exits/):
   - ExitNodes.conf          ready-to-use torrc snippet
   - fast-exits.json.sha256  checksum of fast-exits.json
 
-The downloader tries a direct HTTPS request first and falls back to a SOCKS5
-proxy (default: socks5h://127.0.0.1:9050) if the direct request fails.
+The downloader tries direct HTTPS requests (requests + curl) with retries and
+falls back to a SOCKS5 proxy (default: socks5h://127.0.0.1:9050) if the direct
+request fails. If the network is unavailable and a valid existing output file
+is already present, it keeps that file and exits successfully so CI does not
+fail or publish an empty list.
 """
 
 import argparse
@@ -16,8 +19,10 @@ import hashlib
 import json
 import os
 import re
+import socket
 import subprocess
 import sys
+import time
 from datetime import datetime, timezone
 from urllib.parse import urlparse
 
@@ -89,6 +94,18 @@ def parse_args():
         default=30,
         help="HTTP timeout in seconds (default: 30)",
     )
+    parser.add_argument(
+        "--retries",
+        type=int,
+        default=3,
+        help="number of direct download attempts (default: 3)",
+    )
+    parser.add_argument(
+        "--retry-delay",
+        type=int,
+        default=3,
+        help="base delay in seconds between retries (default: 3)",
+    )
     return parser.parse_args()
 
 
@@ -105,22 +122,83 @@ def _socks_hostport(proxy):
     return value
 
 
-def download_onionoo(url, timeout, socks_proxy):
+def _proxy_reachable(proxy):
+    """Return True if the SOCKS proxy host:port accepts a TCP connection."""
+    hostport = _socks_hostport(proxy)
+    if not hostport:
+        return False
+    host, _, port_text = hostport.rpartition(":")
+    try:
+        port = int(port_text)
+    except ValueError:
+        return False
+    try:
+        with socket.create_connection((host, port), timeout=3):
+            return True
+    except OSError:
+        return False
+
+
+def _curl_get(url, timeout, socks_proxy=None, ipv6=False):
+    """Fetch JSON with curl, optionally through a SOCKS5 hostname proxy."""
+    cmd = ["curl", "-fsSL", "--max-time", str(timeout), "-A", USER_AGENT]
+    if ipv6:
+        cmd.append("-6")
+    if socks_proxy:
+        cmd += ["--socks5-hostname", _socks_hostport(socks_proxy)]
+    cmd.append(url)
+    output = subprocess.check_output(cmd, stderr=subprocess.PIPE)
+    return json.loads(output.decode("utf-8"))
+
+
+def download_onionoo(url, timeout, socks_proxy, retries=3, retry_delay=3):
     headers = {"User-Agent": USER_AGENT}
     errors = []
 
-    # 1. Direct HTTPS request.
-    try:
-        response = requests.get(url, headers=headers, timeout=timeout)
-        response.raise_for_status()
-        return response.json()
-    except Exception as exc:  # noqa: BLE001 - report all fallback reasons
-        errors.append(f"direct: {type(exc).__name__}: {exc}")
+    # 1. Direct HTTPS request with retries. Try both requests and curl because
+    # they use different TLS/network stacks and a runner may block one path.
+    attempts = max(1, retries)
+    for attempt in range(1, attempts + 1):
+        try:
+            response = requests.get(url, headers=headers, timeout=timeout)
+            response.raise_for_status()
+            return response.json()
+        except Exception as exc:  # noqa: BLE001 - report all fallback reasons
+            errors.append(
+                f"direct[{attempt}/{attempts}]: {type(exc).__name__}: {exc}"
+            )
+
+        try:
+            log(f"Direct requests attempt {attempt}/{attempts} failed; trying curl")
+            return _curl_get(url, timeout)
+        except Exception as exc:  # noqa: BLE001
+            errors.append(
+                f"curl-direct[{attempt}/{attempts}]: "
+                f"{type(exc).__name__}: {exc}"
+            )
+
+        try:
+            log("curl direct failed; trying curl over IPv6")
+            return _curl_get(url, timeout, ipv6=True)
+        except Exception as exc:  # noqa: BLE001
+            errors.append(
+                f"curl-ipv6[{attempt}/{attempts}]: "
+                f"{type(exc).__name__}: {exc}"
+            )
+
+        if attempt < attempts:
+            delay = retry_delay * attempt
+            log(f"Direct download failed; retrying in {delay}s")
+            time.sleep(delay)
 
     if not socks_proxy:
         raise RuntimeError("; ".join(errors))
 
-    log(f"Direct download failed ({errors[-1]}); trying SOCKS proxy {socks_proxy}")
+    if not _proxy_reachable(socks_proxy):
+        errors.append(f"socks: proxy {socks_proxy} is not reachable")
+        raise RuntimeError("; ".join(errors))
+
+    log(f"Direct download failed; trying SOCKS proxy {socks_proxy}")
 
     # 2. requests via SOCKS proxy (works when PySocks is installed).
     try:
@@ -140,22 +218,9 @@ def download_onionoo(url, timeout, socks_proxy):
     hostport = _socks_hostport(socks_proxy)
     if hostport:
         try:
-            output = subprocess.check_output(
-                [
-                    "curl",
-                    "-fsSL",
-                    "--max-time",
-                    str(timeout),
-                    "--socks5-hostname",
-                    hostport,
-                    "-A",
-                    USER_AGENT,
-                    url,
-                ],
-                stderr=subprocess.PIPE,
-            )
+            data = _curl_get(url, timeout, socks_proxy)
             log("Downloaded Onionoo data through curl + SOCKS proxy")
-            return json.loads(output.decode("utf-8"))
+            return data
         except Exception as exc:  # noqa: BLE001
             errors.append(f"curl-socks: {type(exc).__name__}: {exc}")
 
@@ -318,6 +383,19 @@ def validate_output(payload):
         raise ValueError("unexpected schema_version")
 
 
+def load_existing_payload(output_dir):
+    """Return a validated existing fast-exits.json, or None."""
+    path = os.path.join(output_dir, "fast-exits.json")
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            payload = json.load(f)
+        validate_output(payload)
+        return payload
+    except Exception as exc:  # noqa: BLE001
+        log(f"Existing {path} is not usable: {type(exc).__name__}: {exc}")
+        return None
+
+
 def write_outputs(output_dir, payload, fingerprints):
     os.makedirs(output_dir, exist_ok=True)
     json_path = os.path.join(output_dir, "fast-exits.json")
@@ -358,9 +436,24 @@ def main():
     else:
         log(f"Fetching {args.url}")
         try:
-            data = download_onionoo(args.url, args.timeout, args.socks_proxy)
+            data = download_onionoo(
+                args.url,
+                args.timeout,
+                args.socks_proxy,
+                retries=args.retries,
+                retry_delay=args.retry_delay,
+            )
         except Exception as exc:  # noqa: BLE001
             log(f"Failed to fetch Onionoo data: {exc}")
+            existing = load_existing_payload(args.output_dir)
+            if existing:
+                log(
+                    "Keeping existing fast-exits data "
+                    f"({existing.get('count')} exits, "
+                    f"generated_at {existing.get('generated_at')})"
+                )
+                return
+            log("No existing valid fast-exits.json to keep")
             raise SystemExit(1)
 
     relays = data.get("relays") or []

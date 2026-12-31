@@ -470,9 +470,14 @@ def send_to_telegram(file_path, caption):
         log(f"Telegram Error: {e}")
 
 def fetch_telegram_bridges():
-    api_id = int(os.getenv("TELEGRAM_API_ID", "0"))
-    api_hash = os.getenv("TELEGRAM_API_HASH", "")
-    session = os.getenv("TELEGRAM_SESSION", "")
+    raw_api_id = (os.getenv("TELEGRAM_API_ID") or "").strip()
+    api_hash = (os.getenv("TELEGRAM_API_HASH") or "").strip()
+    session = (os.getenv("TELEGRAM_SESSION") or "").strip()
+    try:
+        api_id = int(raw_api_id) if raw_api_id else 0
+    except ValueError:
+        log("GetBridgesBot disabled: TELEGRAM_API_ID is not a valid integer.")
+        return {}
     if api_id == 0 or not api_hash or not session:
         log("GetBridgesBot disabled: TELEGRAM_API_ID/API_HASH/SESSION secrets missing.")
         return {}

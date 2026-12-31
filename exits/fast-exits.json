@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T11:24:56Z",
+  "generated_at": "2026-12-31T12:05:19Z",
   "source": "https://onionoo.torproject.org/details?type=relay&running=true&flag=Exit",
   "relays_published": "2026-12-31 10:00:00",
   "algorithm": "flags Exit+Fast+Running, no BadExit, uptime>=24h, policy allows [443], observed_bandwidth>=200000; score=exit_probability*observed_bandwidth; max 3/AS, max 10/country",

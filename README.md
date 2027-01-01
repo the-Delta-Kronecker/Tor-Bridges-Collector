@@ -8,7 +8,7 @@ These bridges from the archive have passed a connectivity test during the last r
 | Transport | IPv4 (Tested) | Count | IPv6 (Tested) | Count |
 | :--- | :--- | :--- | :--- | :--- |
 | **obfs4** | [obfs4_tested.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/obfs4_tested.txt) | **496** | [obfs4_ipv6_tested.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/obfs4_ipv6_tested.txt) | **358** |
-| **WebTunnel** | [webtunnel_tested.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/webtunnel_tested.txt) | **159** | [webtunnel_ipv6_tested.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/webtunnel_ipv6_tested.txt) | **99** |
+| **WebTunnel** | [webtunnel_tested.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/webtunnel_tested.txt) | **206** | [webtunnel_ipv6_tested.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/webtunnel_ipv6_tested.txt) | **98** |
 | **Vanilla** | [vanilla_tested.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/vanilla_tested.txt) | **500** | [vanilla_ipv6_tested.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/vanilla_ipv6_tested.txt) | **76** |
 
 ### Fresh Bridges (Last 72 Hours)
@@ -40,7 +40,7 @@ Exit relays automatically ranked from official Onionoo data (Exit + Fast + Runni
 | [ExitNodes.conf](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/exits/ExitNodes.conf) | Ready-to-use `ExitNodes` + `StrictNodes` torrc snippet |
 | [fast-exits.json.sha256](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/exits/fast-exits.json.sha256) | SHA-256 checksum of `fast-exits.json` |
 
-Exit count: **100** · Generated: **2027-01-01T00:55:44Z** · Onionoo published: **2026-12-31 23:00:00**
+Exit count: **100** · Generated: **2027-01-01T02:02:00Z** · Onionoo published: **2027-01-01 00:00:00**
 
 ## Important Notes on IPv6 & WebTunnel
 

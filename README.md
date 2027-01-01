@@ -40,7 +40,7 @@ Exit relays automatically ranked from official Onionoo data (Exit + Fast + Runni
 | [ExitNodes.conf](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/exits/ExitNodes.conf) | Ready-to-use `ExitNodes` + `StrictNodes` torrc snippet |
 | [fast-exits.json.sha256](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/exits/fast-exits.json.sha256) | SHA-256 checksum of `fast-exits.json` |
 
-Exit count: **100** · Generated: **2027-01-01T14:48:32Z** · Onionoo published: **2027-01-01 13:00:00**
+Exit count: **100** · Generated: **2027-01-01T15:46:12Z** · Onionoo published: **2027-01-01 14:00:00**
 
 ## Important Notes on IPv6 & WebTunnel
 

@@ -7,8 +7,8 @@ These bridges from the archive have passed a connectivity test during the last r
 
 | Transport | IPv4 (Tested) | Count | IPv6 (Tested) | Count |
 | :--- | :--- | :--- | :--- | :--- |
-| **obfs4** | [obfs4_tested.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/obfs4_tested.txt) | **497** | [obfs4_ipv6_tested.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/obfs4_ipv6_tested.txt) | **358** |
-| **WebTunnel** | [webtunnel_tested.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/webtunnel_tested.txt) | **205** | [webtunnel_ipv6_tested.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/webtunnel_ipv6_tested.txt) | **98** |
+| **obfs4** | [obfs4_tested.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/obfs4_tested.txt) | **496** | [obfs4_ipv6_tested.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/obfs4_ipv6_tested.txt) | **359** |
+| **WebTunnel** | [webtunnel_tested.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/webtunnel_tested.txt) | **158** | [webtunnel_ipv6_tested.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/webtunnel_ipv6_tested.txt) | **98** |
 | **Vanilla** | [vanilla_tested.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/vanilla_tested.txt) | **500** | [vanilla_ipv6_tested.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/vanilla_ipv6_tested.txt) | **76** |
 
 ### Fresh Bridges (Last 72 Hours)
@@ -17,15 +17,15 @@ Bridges discovered within the last 3 days.
 | Transport | IPv4 (72h) | Count | IPv6 (72h) | Count |
 | :--- | :--- | :--- | :--- | :--- |
 | **obfs4** | [obfs4_72h.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/obfs4_72h.txt) | **2** | [obfs4_ipv6_72h.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/obfs4_ipv6_72h.txt) | **2** |
-| **WebTunnel** | [webtunnel_72h.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/webtunnel_72h.txt) | **2** | [webtunnel_ipv6_72h.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/webtunnel_ipv6_72h.txt) | **2** |
-| **Vanilla** | [vanilla_72h.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/vanilla_72h.txt) | **2** | [vanilla_ipv6_72h.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/vanilla_ipv6_72h.txt) | **2** |
+| **WebTunnel** | [webtunnel_72h.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/webtunnel_72h.txt) | **1** | [webtunnel_ipv6_72h.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/webtunnel_ipv6_72h.txt) | **1** |
+| **Vanilla** | [vanilla_72h.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/vanilla_72h.txt) | **1** | [vanilla_ipv6_72h.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/vanilla_ipv6_72h.txt) | **1** |
 
 ### Full Archive (Since 2026-01-30)
 History of all collected bridges.
 
 | Transport | IPv4 | Count | IPv6 | Count |
 | :--- | :--- | :--- | :--- | :--- |
-| **obfs4** | [obfs4.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/obfs4.txt) | **683** | [obfs4_ipv6.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/obfs4_ipv6.txt) | **358** |
+| **obfs4** | [obfs4.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/obfs4.txt) | **683** | [obfs4_ipv6.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/obfs4_ipv6.txt) | **359** |
 | **WebTunnel** | [webtunnel.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/webtunnel.txt) | **311** | [webtunnel_ipv6.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/webtunnel_ipv6.txt) | **265** |
 | **Vanilla** | [vanilla.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/vanilla.txt) | **506** | [vanilla_ipv6.txt](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/bridge/vanilla_ipv6.txt) | **76** |
 
@@ -40,7 +40,7 @@ Exit relays automatically ranked from official Onionoo data (Exit + Fast + Runni
 | [ExitNodes.conf](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/exits/ExitNodes.conf) | Ready-to-use `ExitNodes` + `StrictNodes` torrc snippet |
 | [fast-exits.json.sha256](https://raw.githubusercontent.com/the-Delta-Kronecker/Tor-Bridges-Collector/refs/heads/main/exits/fast-exits.json.sha256) | SHA-256 checksum of `fast-exits.json` |
 
-Exit count: **100** · Generated: **2027-01-01T23:32:02Z** · Onionoo published: **2027-01-01 22:00:00**
+Exit count: **100** · Generated: **2027-01-02T01:53:45Z** · Onionoo published: **2027-01-02 00:00:00**
 
 ## Important Notes on IPv6 & WebTunnel
 

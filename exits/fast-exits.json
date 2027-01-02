@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T12:42:13Z",
+  "generated_at": "2027-01-02T13:43:25Z",
   "source": "https://onionoo.torproject.org/details?type=relay&running=true&flag=Exit",
-  "relays_published": "2027-01-02 11:00:00",
+  "relays_published": "2027-01-02 12:00:00",
   "algorithm": "flags Exit+Fast+Running, no BadExit, uptime>=24h, policy allows [443], observed_bandwidth>=200000; score=exit_probability*observed_bandwidth; max 3/AS, max 10/country",
   "count": 100,
   "exits": [
@@ -10,8 +10,8 @@
       "fingerprint": "CBCC85F335E20705F791CFC8685951C90E24134D",
       "nickname": "freedomHostingByXOR",
       "observed_bandwidth": 120121005,
-      "exit_probability": 0.0039785616,
-      "score": 477908.81784640794,
+      "exit_probability": 0.0039786594,
+      "score": 477920.565680697,
       "flags": [
         "Exit",
         "Fast",
@@ -40,8 +40,8 @@
       "fingerprint": "14FD4C1682DE0AC182B7553D83B8D7502575E854",
       "nickname": "MixingExRelay",
       "observed_bandwidth": 81455588,
-      "exit_probability": 0.0028595913,
-      "score": 232929.69078118438,
+      "exit_probability": 0.0028596616,
+      "score": 232935.4171090208,
       "flags": [
         "Exit",
         "Fast",
@@ -80,8 +80,8 @@
       "fingerprint": "5E8C6ED4E0604301DED6810C2EAD0B893DDD169F",
       "nickname": "fastforward",
       "observed_bandwidth": 91299414,
-      "exit_probability": 0.0022379411,
-      "score": 204322.71099651538,
+      "exit_probability": 0.0022379959,
+      "score": 204327.71420440258,
       "flags": [
         "Exit",
         "Fast",
@@ -176,8 +176,8 @@
       "fingerprint": "1B757597C05680425CC87B8E944F0A61E8EC731E",
       "nickname": "tanja",
       "observed_bandwidth": 74359504,
-      "exit_probability": 0.002113611,
-      "score": 157167.06560894402,
+      "exit_probability": 0.002113663,
+      "score": 157170.932303152,
       "flags": [
         "Exit",
         "Fast",
@@ -205,8 +205,8 @@
       "fingerprint": "0C0AD2EBB54306EF19B85CF6A189112683D3256A",
       "nickname": "RaptorDE",
       "observed_bandwidth": 70659731,
-      "exit_probability": 0.0019892808,
-      "score": 140562.0462114648,
+      "exit_probability": 0.0019893297,
+      "score": 140565.5014723107,
       "flags": [
         "Exit",
         "Fast",
@@ -232,8 +232,8 @@
       "fingerprint": "678B3A694071537AD62723BDA96C6CF1358AE67A",
       "nickname": "torexitams01",
       "observed_bandwidth": 67845554,
-      "exit_probability": 0.0018649509,
-      "score": 126528.6269932986,
+      "exit_probability": 0.0018649966,
+      "score": 126531.7275351164,
       "flags": [
         "Exit",
         "Fast",
@@ -272,8 +272,8 @@
       "fingerprint": "E8AD8C4FDC3FE152150C005BB2EAA6A0990B74DF",
       "nickname": "F3Netze",
       "observed_bandwidth": 74229507,
-      "exit_probability": 0.0016162908,
-      "score": 119976.46925263561,
+      "exit_probability": 0.0016163304,
+      "score": 119979.4087411128,
       "flags": [
         "Exit",
         "Fast",
@@ -300,8 +300,8 @@
       "fingerprint": "E8C8667CAF3D5148E52ECF736A7B204982F78EAA",
       "nickname": "F3Netze",
       "observed_bandwidth": 64093389,
-      "exit_probability": 0.0018649509,
-      "score": 119531.02349960011,
+      "exit_probability": 0.0018649966,
+      "score": 119533.9525674774,
       "flags": [
         "Exit",
         "Fast",
@@ -328,8 +328,8 @@
       "fingerprint": "6FF365871E808EB67A1C61CA5268ECB3BFCD17A2",
       "nickname": "TORnadoExit02",
       "observed_bandwidth": 61877039,
-      "exit_probability": 0.0018649509,
-      "score": 115397.6395723851,
+      "exit_probability": 0.0018649966,
+      "score": 115400.4673530674,
       "flags": [
         "Exit",
         "Fast",
@@ -390,8 +390,8 @@
       "fingerprint": "673B173C4E6B40579B62018F7070660A10997E5C",
       "nickname": "TORfuExit02",
       "observed_bandwidth": 61461310,
-      "exit_probability": 0.0018649509,
-      "score": 114622.325399679,
+      "exit_probability": 0.0018649966,
+      "score": 114625.134181546,
       "flags": [
         "Exit",
         "Fast",
@@ -449,8 +449,8 @@
       "fingerprint": "9928E342EF92F2411D8D68ADC18F6D2B5367171D",
       "nickname": "torexitams02",
       "observed_bandwidth": 64880592,
-      "exit_probability": 0.0017406208,
-      "score": 112932.5079515136,
+      "exit_probability": 0.0017406635,
+      "score": 112935.27835279201,
       "flags": [
         "Exit",
         "Fast",
@@ -490,8 +490,8 @@
       "fingerprint": "555141A0F85B5731E2E894D513848E60B82D8E3C",
       "nickname": "TORnadoExit01",
       "observed_bandwidth": 59828431,
-      "exit_probability": 0.0018649509,
-      "score": 111577.0862390379,
+      "exit_probability": 0.0018649966,
+      "score": 111579.8203983346,
       "flags": [
         "Exit",
         "Fast",
@@ -552,8 +552,8 @@
       "fingerprint": "F21760E63FE2BB45629BB14FCDB0FD677485DAF8",
       "nickname": "relayondemogorgon",
       "observed_bandwidth": 63155670,
-      "exit_probability": 0.0017406208,
-      "score": 109930.07283993601,
+      "exit_probability": 0.0017406635,
+      "score": 109932.76958704501,
       "flags": [
         "Exit",
         "Fast",
@@ -580,8 +580,8 @@
       "fingerprint": "82E2708957A41EDA0819EE1C5FFC3E2DC38B9FE9",
       "nickname": "torexitams00",
       "observed_bandwidth": 61395398,
-      "exit_probability": 0.0017406208,
-      "score": 106866.1067830784,
+      "exit_probability": 0.0017406635,
+      "score": 106868.728366573,
       "flags": [
         "Exit",
         "Fast",
@@ -620,8 +620,8 @@
       "fingerprint": "271F0BC057ECAF008E5D1049F8ADF08003616149",
       "nickname": "b00b135",
       "observed_bandwidth": 61955539,
-      "exit_probability": 0.0016162908,
-      "score": 100138.1676947412,
+      "exit_probability": 0.0016163304,
+      "score": 100140.6211340856,
       "flags": [
         "Exit",
         "Fast",
@@ -650,8 +650,8 @@
       "fingerprint": "0ED4CA8A8E6CE2D28D6D23B20815AE3982646FCB",
       "nickname": "Hermes",
       "observed_bandwidth": 56740864,
-      "exit_probability": 0.0014919607,
-      "score": 84655.1391720448,
+      "exit_probability": 0.0014919973,
+      "score": 84657.2158876672,
       "flags": [
         "Exit",
         "Fast",
@@ -675,174 +675,11 @@
       "rank": 16
     },
     {
-      "fingerprint": "376DC7CAD597D3A4CBB651999CFAD0E77DC9AE8C",
-      "nickname": "ForPrivacyNET",
-      "observed_bandwidth": 52633600,
-      "exit_probability": 0.0014919607,
-      "score": 78527.26269952001,
-      "flags": [
-        "Exit",
-        "Fast",
-        "Guard",
-        "HSDir",
-        "Running",
-        "Stable",
-        "V2Dir",
-        "Valid"
-      ],
-      "version": "0.4.9.18",
-      "as_number": "AS53667",
-      "as_name": "FranTech Solutions",
-      "country": "CH",
-      "exit_policy_summary": {
-        "accept": [
-          "20-21",
-          "23",
-          "43",
-          "53",
-          "79-81",
-          "88",
-          "110",
-          "143",
-          "194",
-          "220",
-          "389",
-          "443",
-          "464",
-          "531",
-          "543-544",
-          "554",
-          "563",
-          "636",
-          "706",
-          "749",
-          "853",
-          "873",
-          "902-904",
-          "981",
-          "989-995",
-          "1194",
-          "1220",
-          "1293",
-          "1500",
-          "1533",
-          "1677",
-          "1723",
-          "1755",
-          "1863",
-          "2082-2083",
-          "2086-2087",
-          "2095-2096",
-          "2102-2104",
-          "3128",
-          "3389",
-          "3690",
-          "4321",
-          "4643",
-          "5050",
-          "5190",
-          "5222-5223",
-          "5228",
-          "5900",
-          "6679",
-          "6697",
-          "8000",
-          "8008",
-          "8074",
-          "8080",
-          "8082",
-          "8087-8088",
-          "8232-8233",
-          "8332-8333",
-          "8443",
-          "8888",
-          "9418",
-          "9999-10000",
-          "11371",
-          "18080-18081",
-          "19294",
-          "19638",
-          "38080-38081",
-          "50002",
-          "64738"
-        ]
-      },
-      "rank": 17
-    },
-    {
-      "fingerprint": "E70906B974DF23A6858B06FED589DC3696781F00",
-      "nickname": "zarathustra",
-      "observed_bandwidth": 55847527,
-      "exit_probability": 0.0013676307,
-      "score": 76378.7924442789,
-      "flags": [
-        "Exit",
-        "Fast",
-        "Running",
-        "Stable",
-        "Valid"
-      ],
-      "version": "0.4.9.18",
-      "as_number": "AS680",
-      "as_name": "Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.",
-      "country": "DE",
-      "exit_policy_summary": {
-        "accept": [
-          "53",
-          "80",
-          "110",
-          "143",
-          "220",
-          "443",
-          "991-993",
-          "995",
-          "1293",
-          "3690",
-          "4321",
-          "5222-5223",
-          "5228",
-          "9418",
-          "11371",
-          "64738"
-        ]
-      },
-      "rank": 18
-    },
-    {
-      "fingerprint": "C8CECB8BC21D8D9112B9223045299945CAB350C7",
-      "nickname": "bernd",
-      "observed_bandwidth": 55564800,
-      "exit_probability": 0.0013676307,
-      "score": 75992.12631935999,
-      "flags": [
-        "Exit",
-        "Fast",
-        "Guard",
-        "HSDir",
-        "Running",
-        "Stable",
-        "V2Dir",
-        "Valid"
-      ],
-      "version": "0.4.9.11",
-      "as_number": "AS206075",
-      "as_name": "Hollander & Jacobsen UG (haftungsbeschraenkt)",
-      "country": "NL",
-      "exit_policy_summary": {
-        "accept": [
-          "53",
-          "80",
-          "443"
-        ]
-      },
-      "rank": 19
-    },
-    {
       "fingerprint": "237EC448BBF1D16AB44321B81415F0B02A0549A5",
       "nickname": "ExploitWednesday",
-      "observed_bandwidth": 50553154,
-      "exit_probability": 0.0014919607,
-      "score": 75423.31902904781,
+      "observed_bandwidth": 53802826,
+      "exit_probability": 0.0014919973,
+      "score": 80273.6711243698,
       "flags": [
         "Exit",
         "Fast",
@@ -931,14 +768,177 @@
           "64738"
         ]
       },
+      "rank": 17
+    },
+    {
+      "fingerprint": "376DC7CAD597D3A4CBB651999CFAD0E77DC9AE8C",
+      "nickname": "ForPrivacyNET",
+      "observed_bandwidth": 52633600,
+      "exit_probability": 0.0014919973,
+      "score": 78529.18908928,
+      "flags": [
+        "Exit",
+        "Fast",
+        "Guard",
+        "HSDir",
+        "Running",
+        "Stable",
+        "V2Dir",
+        "Valid"
+      ],
+      "version": "0.4.9.18",
+      "as_number": "AS53667",
+      "as_name": "FranTech Solutions",
+      "country": "CH",
+      "exit_policy_summary": {
+        "accept": [
+          "20-21",
+          "23",
+          "43",
+          "53",
+          "79-81",
+          "88",
+          "110",
+          "143",
+          "194",
+          "220",
+          "389",
+          "443",
+          "464",
+          "531",
+          "543-544",
+          "554",
+          "563",
+          "636",
+          "706",
+          "749",
+          "853",
+          "873",
+          "902-904",
+          "981",
+          "989-995",
+          "1194",
+          "1220",
+          "1293",
+          "1500",
+          "1533",
+          "1677",
+          "1723",
+          "1755",
+          "1863",
+          "2082-2083",
+          "2086-2087",
+          "2095-2096",
+          "2102-2104",
+          "3128",
+          "3389",
+          "3690",
+          "4321",
+          "4643",
+          "5050",
+          "5190",
+          "5222-5223",
+          "5228",
+          "5900",
+          "6679",
+          "6697",
+          "8000",
+          "8008",
+          "8074",
+          "8080",
+          "8082",
+          "8087-8088",
+          "8232-8233",
+          "8332-8333",
+          "8443",
+          "8888",
+          "9418",
+          "9999-10000",
+          "11371",
+          "18080-18081",
+          "19294",
+          "19638",
+          "38080-38081",
+          "50002",
+          "64738"
+        ]
+      },
+      "rank": 18
+    },
+    {
+      "fingerprint": "E70906B974DF23A6858B06FED589DC3696781F00",
+      "nickname": "zarathustra",
+      "observed_bandwidth": 55847527,
+      "exit_probability": 0.0013676642,
+      "score": 76380.6633364334,
+      "flags": [
+        "Exit",
+        "Fast",
+        "Running",
+        "Stable",
+        "Valid"
+      ],
+      "version": "0.4.9.18",
+      "as_number": "AS680",
+      "as_name": "Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.",
+      "country": "DE",
+      "exit_policy_summary": {
+        "accept": [
+          "53",
+          "80",
+          "110",
+          "143",
+          "220",
+          "443",
+          "991-993",
+          "995",
+          "1293",
+          "3690",
+          "4321",
+          "5222-5223",
+          "5228",
+          "9418",
+          "11371",
+          "64738"
+        ]
+      },
+      "rank": 19
+    },
+    {
+      "fingerprint": "C8CECB8BC21D8D9112B9223045299945CAB350C7",
+      "nickname": "bernd",
+      "observed_bandwidth": 55564800,
+      "exit_probability": 0.0013676642,
+      "score": 75993.98774016001,
+      "flags": [
+        "Exit",
+        "Fast",
+        "Guard",
+        "HSDir",
+        "Running",
+        "Stable",
+        "V2Dir",
+        "Valid"
+      ],
+      "version": "0.4.9.11",
+      "as_number": "AS206075",
+      "as_name": "Hollander & Jacobsen UG (haftungsbeschraenkt)",
+      "country": "NL",
+      "exit_policy_summary": {
+        "accept": [
+          "53",
+          "80",
+          "443"
+        ]
+      },
       "rank": 20
     },
     {
       "fingerprint": "141C317F74D92DA44FAA072F6BFD0C98DEFF9066",
       "nickname": "kramse03",
       "observed_bandwidth": 52265781,
-      "exit_probability": 0.0012433006,
-      "score": 64982.076876768595,
+      "exit_probability": 0.0012433311,
+      "score": 64983.6709830891,
       "flags": [
         "Exit",
         "Fast",
@@ -973,8 +973,8 @@
       "fingerprint": "D71B1CA1C9DC7E8CA64158E106AD770A21160FEE",
       "nickname": "Unnamed",
       "observed_bandwidth": 49383006,
-      "exit_probability": 0.0012433006,
-      "score": 61397.9209896036,
+      "exit_probability": 0.0012433311,
+      "score": 61399.427171286596,
       "flags": [
         "Exit",
         "Fast",
@@ -1010,8 +1010,8 @@
       "fingerprint": "0F1A467F95C7E86F4337B4D246B87C96E41D547D",
       "nickname": "nbrelay1",
       "observed_bandwidth": 50425796,
-      "exit_probability": 0.0011314035,
-      "score": 57051.922084686,
+      "exit_probability": 0.0011314313,
+      "score": 57053.323921814794,
       "flags": [
         "Exit",
         "Fast",
@@ -1039,8 +1039,8 @@
       "fingerprint": "9DEA7B6531B446EA1AB9089EB59F04E75C524FC5",
       "nickname": "dotsrcExit5",
       "observed_bandwidth": 50312770,
-      "exit_probability": 0.0011189706,
-      "score": 56298.510434562,
+      "exit_probability": 0.0011189979,
+      "score": 56299.883973182994,
       "flags": [
         "Exit",
         "Fast",
@@ -1134,8 +1134,8 @@
       "fingerprint": "A523B1C5787B4FECC9DCD3DDD69EC1D77FCFE3A1",
       "nickname": "TorIceCreamExit",
       "observed_bandwidth": 50882693,
-      "exit_probability": 0.0010816714,
-      "score": 55038.3537730802,
+      "exit_probability": 0.001081698,
+      "score": 55039.707252714004,
       "flags": [
         "Exit",
         "Fast",
@@ -1161,59 +1161,11 @@
       "rank": 25
     },
     {
-      "fingerprint": "D245562786DBAB44C051B87E2ACE61A9CF918BDF",
-      "nickname": "0pt1mUsN3t",
-      "observed_bandwidth": 43618945,
-      "exit_probability": 0.0012433006,
-      "score": 54231.46048986699,
-      "flags": [
-        "Exit",
-        "Fast",
-        "Running",
-        "Stable",
-        "V2Dir",
-        "Valid"
-      ],
-      "version": "0.4.9.17",
-      "as_number": "AS28753",
-      "as_name": "Leaseweb Deutschland GmbH",
-      "country": "DE",
-      "exit_policy_summary": {
-        "accept": [
-          "20-23",
-          "43",
-          "53",
-          "79-90",
-          "110",
-          "143",
-          "194",
-          "443",
-          "990-995",
-          "1194",
-          "1723",
-          "2080-2100",
-          "3128",
-          "3389",
-          "3690",
-          "4321",
-          "4643",
-          "5050",
-          "5190",
-          "5900",
-          "8000-8100",
-          "8443",
-          "8888",
-          "10000"
-        ]
-      },
-      "rank": 26
-    },
-    {
       "fingerprint": "72F50D683EC0E4BCE26047F9E11F3B0217A7D7EC",
       "nickname": "eageloven",
       "observed_bandwidth": 46922194,
-      "exit_probability": 0.0011438365,
-      "score": 53671.318157281,
+      "exit_probability": 0.0011562979,
+      "score": 54256.034385592604,
       "flags": [
         "Exit",
         "Fast",
@@ -1289,14 +1241,62 @@
           "64738"
         ]
       },
+      "rank": 26
+    },
+    {
+      "fingerprint": "D245562786DBAB44C051B87E2ACE61A9CF918BDF",
+      "nickname": "0pt1mUsN3t",
+      "observed_bandwidth": 43618945,
+      "exit_probability": 0.0012433311,
+      "score": 54232.790867689495,
+      "flags": [
+        "Exit",
+        "Fast",
+        "Running",
+        "Stable",
+        "V2Dir",
+        "Valid"
+      ],
+      "version": "0.4.9.17",
+      "as_number": "AS28753",
+      "as_name": "Leaseweb Deutschland GmbH",
+      "country": "DE",
+      "exit_policy_summary": {
+        "accept": [
+          "20-23",
+          "43",
+          "53",
+          "79-90",
+          "110",
+          "143",
+          "194",
+          "443",
+          "990-995",
+          "1194",
+          "1723",
+          "2080-2100",
+          "3128",
+          "3389",
+          "3690",
+          "4321",
+          "4643",
+          "5050",
+          "5190",
+          "5900",
+          "8000-8100",
+          "8443",
+          "8888",
+          "10000"
+        ]
+      },
       "rank": 27
     },
     {
       "fingerprint": "70E8A0B48EFC2DEA26790ECA52F07A7BBCA7BE19",
       "nickname": "NTH21R8",
       "observed_bandwidth": 47224739,
-      "exit_probability": 0.00096977444,
-      "score": 45797.34481787116,
+      "exit_probability": 0.00096979825,
+      "score": 45798.46923890675,
       "flags": [
         "Exit",
         "Fast",
@@ -1336,8 +1336,8 @@
       "fingerprint": "5796FE1EB5744EB363FDB499FFBC2F7933C0CA4A",
       "nickname": "dotsrcExit4",
       "observed_bandwidth": 44592955,
-      "exit_probability": 0.0010195065,
-      "score": 45462.8074767075,
+      "exit_probability": 0.0010195315,
+      "score": 45463.9223005825,
       "flags": [
         "Exit",
         "Fast",
@@ -1431,8 +1431,8 @@
       "fingerprint": "CF7EE0C16691A01D537E61CE824E22AEDC53A47A",
       "nickname": "kramse01",
       "observed_bandwidth": 40636535,
-      "exit_probability": 0.0010443724,
-      "score": 42439.675585633995,
+      "exit_probability": 0.001044398,
+      "score": 42440.71588093,
       "flags": [
         "Exit",
         "Fast",
@@ -1467,8 +1467,8 @@
       "fingerprint": "45D276D6A51DAE5C6F39A655ECE647DDEA9FAEF4",
       "nickname": "dotsrcExit10",
       "observed_bandwidth": 42582148,
-      "exit_probability": 0.00095734146,
-      "score": 40765.65573625608,
+      "exit_probability": 0.0009573649,
+      "score": 40766.6538618052,
       "flags": [
         "Exit",
         "Fast",
@@ -1562,8 +1562,8 @@
       "fingerprint": "07ACFB0801E4F74F5610F870B5FCBB5539DBCBD1",
       "nickname": "kramse02",
       "observed_bandwidth": 42876567,
-      "exit_probability": 0.0009449084,
-      "score": 40514.4283214628,
+      "exit_probability": 0.00094493164,
+      "score": 40515.42477287988,
       "flags": [
         "Exit",
         "Fast",
@@ -1598,8 +1598,8 @@
       "fingerprint": "40FDEB144915E345290815534E3725DBBDABA0B0",
       "nickname": "terNOicebeer22",
       "observed_bandwidth": 43383808,
-      "exit_probability": 0.0009200424,
-      "score": 39914.9428334592,
+      "exit_probability": 0.000920065,
+      "score": 39915.923307519995,
       "flags": [
         "Exit",
         "Fast",
@@ -1630,8 +1630,8 @@
       "fingerprint": "E2B7CE01E2086332986EF6D94F6ECC80A0C4FEF6",
       "nickname": "terNOicebeer16",
       "observed_bandwidth": 42454016,
-      "exit_probability": 0.0009200424,
-      "score": 39059.4947702784,
+      "exit_probability": 0.000920065,
+      "score": 39060.45423104,
       "flags": [
         "Exit",
         "Fast",
@@ -1659,11 +1659,11 @@
       "rank": 34
     },
     {
-      "fingerprint": "11729F39201A8A1335B08C20257AEB6303E4178D",
-      "nickname": "mentoreth22",
-      "observed_bandwidth": 37835748,
-      "exit_probability": 0.0010195065,
-      "score": 38573.791018362004,
+      "fingerprint": "98697EF93E26DD52CD96D3F998BF20B2A4162291",
+      "nickname": "lunar13",
+      "observed_bandwidth": 37671678,
+      "exit_probability": 0.0010319648,
+      "score": 38875.845652934404,
       "flags": [
         "Exit",
         "Fast",
@@ -1674,22 +1674,81 @@
         "V2Dir",
         "Valid"
       ],
-      "version": "0.4.9.18",
-      "as_number": "AS60404",
-      "as_name": "The Infrastructure Group B.V.",
-      "country": "NL",
+      "version": "0.4.9.17",
+      "as_number": "AS213873",
+      "as_name": "MOJI SAS",
+      "country": "FR",
       "exit_policy_summary": {
-        "reject": [
-          "25",
-          "119",
-          "135-139",
-          "445",
+        "accept": [
+          "20-23",
+          "43",
+          "53",
+          "79-81",
+          "88",
+          "110",
+          "143",
+          "194",
+          "220",
+          "389",
+          "443",
+          "464-465",
+          "531",
+          "543-544",
+          "554",
           "563",
-          "1214",
-          "4661-4666",
-          "6346-6429",
-          "6699",
-          "6881-6999"
+          "587",
+          "636",
+          "706",
+          "749",
+          "873",
+          "902-904",
+          "981",
+          "989-995",
+          "1194",
+          "1220",
+          "1293",
+          "1500",
+          "1533",
+          "1677",
+          "1723",
+          "1755",
+          "1863",
+          "2082-2083",
+          "2086-2087",
+          "2095-2096",
+          "2102-2104",
+          "3128",
+          "3389",
+          "3690",
+          "4321",
+          "4643",
+          "5050",
+          "5190",
+          "5222-5223",
+          "5228",
+          "5900",
+          "6660-6669",
+          "6679",
+          "6697",
+          "8000",
+          "8008",
+          "8074",
+          "8080",
+          "8082",
+          "8087-8088",
+          "8232-8233",
+          "8332-8333",
+          "8443",
+          "8888",
+          "9418",
+          "9999-10000",
+          "11371",
+          "18080-18081",
+          "18089",
+          "19294",
+          "19638",
+          "50002",
+          "64738"
         ]
       },
       "rank": 35
@@ -1698,8 +1757,8 @@
       "fingerprint": "EC4F16459BCDBD84C70DB245CBC3D8993296681F",
       "nickname": "NTH14R4",
       "observed_bandwidth": 38946145,
-      "exit_probability": 0.0009822075,
-      "score": 38253.1957150875,
+      "exit_probability": 0.0009822316,
+      "score": 38254.134317182004,
       "flags": [
         "Exit",
         "Fast",
@@ -1736,11 +1795,74 @@
       "rank": 36
     },
     {
+      "fingerprint": "11729F39201A8A1335B08C20257AEB6303E4178D",
+      "nickname": "mentoreth22",
+      "observed_bandwidth": 37835748,
+      "exit_probability": 0.0010070981,
+      "score": 38104.3099228788,
+      "flags": [
+        "Exit",
+        "Fast",
+        "Guard",
+        "HSDir",
+        "Running",
+        "Stable",
+        "V2Dir",
+        "Valid"
+      ],
+      "version": "0.4.9.18",
+      "as_number": "AS60404",
+      "as_name": "The Infrastructure Group B.V.",
+      "country": "NL",
+      "exit_policy_summary": {
+        "reject": [
+          "25",
+          "119",
+          "135-139",
+          "445",
+          "563",
+          "1214",
+          "4661-4666",
+          "6346-6429",
+          "6699",
+          "6881-6999"
+        ]
+      },
+      "rank": 37
+    },
+    {
+      "fingerprint": "68913B1F1778805752BD012AE425E50725AF2ED3",
+      "nickname": "vanguardblackrock",
+      "observed_bandwidth": 41799476,
+      "exit_probability": 0.0009076317,
+      "score": 37938.5294609892,
+      "flags": [
+        "Exit",
+        "Fast",
+        "HSDir",
+        "Running",
+        "Stable",
+        "V2Dir",
+        "Valid"
+      ],
+      "version": "0.4.9.18",
+      "as_number": "AS50049",
+      "as_name": "RedSwitches Pty LTD.",
+      "country": "FR",
+      "exit_policy_summary": {
+        "accept": [
+          "80",
+          "443"
+        ]
+      },
+      "rank": 38
+    },
+    {
       "fingerprint": "EEEFC9F693B3BB72C1069EC8CDAF2E6C40FCC47D",
       "nickname": "arecoque7",
       "observed_bandwidth": 38682708,
-      "exit_probability": 0.00096977444,
-      "score": 37513.501488383525,
+      "exit_probability": 0.00096979825,
+      "score": 37514.422523661,
       "flags": [
         "Exit",
         "Fast",
@@ -1827,136 +1949,14 @@
           "64738"
         ]
       },
-      "rank": 37
-    },
-    {
-      "fingerprint": "0AFD832F09B6C2C9E0FE99E78B29E2ED325B0E54",
-      "nickname": "Exit",
-      "observed_bandwidth": 39691184,
-      "exit_probability": 0.00093247544,
-      "score": 37011.05426452096,
-      "flags": [
-        "Exit",
-        "Fast",
-        "Guard",
-        "HSDir",
-        "Running",
-        "Stable",
-        "V2Dir",
-        "Valid"
-      ],
-      "version": "0.4.9.18",
-      "as_number": "AS200651",
-      "as_name": "FlokiNET ehf",
-      "country": "NL",
-      "exit_policy_summary": {
-        "accept": [
-          "20-23",
-          "43",
-          "53",
-          "79-81",
-          "88",
-          "110",
-          "143",
-          "194",
-          "220",
-          "389",
-          "443",
-          "464-465",
-          "531",
-          "543-544",
-          "554",
-          "563",
-          "587",
-          "636",
-          "706",
-          "749",
-          "873",
-          "902-904",
-          "981",
-          "989-995",
-          "1194",
-          "1220",
-          "1293",
-          "1500",
-          "1533",
-          "1677",
-          "1723",
-          "1755",
-          "1863",
-          "2082-2083",
-          "2086-2087",
-          "2095-2096",
-          "2102-2104",
-          "3128",
-          "3389",
-          "3690",
-          "4321",
-          "4643",
-          "5050",
-          "5190",
-          "5222-5223",
-          "5228",
-          "5900",
-          "6660-6669",
-          "6679",
-          "6697",
-          "8000",
-          "8008",
-          "8074",
-          "8080",
-          "8082",
-          "8087-8088",
-          "8232-8233",
-          "8332-8333",
-          "8443",
-          "8888",
-          "9418",
-          "9999-10000",
-          "11371",
-          "18080-18081",
-          "18089",
-          "19294",
-          "19638",
-          "50002",
-          "64738"
-        ]
-      },
-      "rank": 38
-    },
-    {
-      "fingerprint": "68913B1F1778805752BD012AE425E50725AF2ED3",
-      "nickname": "vanguardblackrock",
-      "observed_bandwidth": 41799476,
-      "exit_probability": 0.00085787737,
-      "score": 35858.82453825812,
-      "flags": [
-        "Exit",
-        "Fast",
-        "HSDir",
-        "Running",
-        "Stable",
-        "V2Dir",
-        "Valid"
-      ],
-      "version": "0.4.9.18",
-      "as_number": "AS50049",
-      "as_name": "RedSwitches Pty LTD.",
-      "country": "FR",
-      "exit_policy_summary": {
-        "accept": [
-          "80",
-          "443"
-        ]
-      },
       "rank": 39
     },
     {
-      "fingerprint": "98697EF93E26DD52CD96D3F998BF20B2A4162291",
-      "nickname": "lunar13",
-      "observed_bandwidth": 33478427,
-      "exit_probability": 0.0010195065,
-      "score": 34131.4739362755,
+      "fingerprint": "84F062F1BBF663D4BA71861AB6AEC74933FE1C2B",
+      "nickname": "lunar5",
+      "observed_bandwidth": 37578170,
+      "exit_probability": 0.0009946648,
+      "score": 37377.682947416,
       "flags": [
         "Exit",
         "Fast",
@@ -2047,11 +2047,11 @@
       "rank": 40
     },
     {
-      "fingerprint": "84F062F1BBF663D4BA71861AB6AEC74933FE1C2B",
-      "nickname": "lunar5",
-      "observed_bandwidth": 37578170,
-      "exit_probability": 0.0009076094,
-      "score": 34106.300326798,
+      "fingerprint": "0AFD832F09B6C2C9E0FE99E78B29E2ED325B0E54",
+      "nickname": "Exit",
+      "observed_bandwidth": 39691184,
+      "exit_probability": 0.0009324983,
+      "score": 37011.9616049872,
       "flags": [
         "Exit",
         "Fast",
@@ -2062,10 +2062,10 @@
         "V2Dir",
         "Valid"
       ],
-      "version": "0.4.9.17",
-      "as_number": "AS213873",
-      "as_name": "MOJI SAS",
-      "country": "FR",
+      "version": "0.4.9.18",
+      "as_number": "AS200651",
+      "as_name": "FlokiNET ehf",
+      "country": "NL",
       "exit_policy_summary": {
         "accept": [
           "20-23",
@@ -2144,9 +2144,9 @@
     {
       "fingerprint": "3287F79D9C1687BF7F3A9D140369CA64D2FD111B",
       "nickname": "terNOicebeer17",
-      "observed_bandwidth": 40386560,
-      "exit_probability": 0.0008081454,
-      "score": 32638.212685824,
+      "observed_bandwidth": 41356096,
+      "exit_probability": 0.0008081652,
+      "score": 33422.557595059196,
       "flags": [
         "Exit",
         "Fast",
@@ -2177,8 +2177,8 @@
       "fingerprint": "CBFD3B3032BFB9C2F8B21A0CD0D4E7D098A6317B",
       "nickname": "raschera",
       "observed_bandwidth": 39044307,
-      "exit_probability": 0.00079571235,
-      "score": 31068.037277091447,
+      "exit_probability": 0.0007957319,
+      "score": 31068.8005932933,
       "flags": [
         "Exit",
         "Fast",
@@ -2204,8 +2204,8 @@
       "fingerprint": "132395E199674BC4E65EA90DA0150D51D12B8221",
       "nickname": "httpx",
       "observed_bandwidth": 43667851,
-      "exit_probability": 0.0007086813,
-      "score": 30946.589414886297,
+      "exit_probability": 0.0007086987,
+      "score": 30947.3492354937,
       "flags": [
         "Exit",
         "Fast",
@@ -2231,8 +2231,8 @@
       "fingerprint": "4FCA270A887D2BB0666A05EF45B393C7A6B13214",
       "nickname": "bludicapra",
       "observed_bandwidth": 37708416,
-      "exit_probability": 0.00082057837,
-      "score": 30942.71053656192,
+      "exit_probability": 0.0008205985,
+      "score": 30943.469606976,
       "flags": [
         "Exit",
         "Fast",
@@ -2258,8 +2258,8 @@
       "fingerprint": "CD1FD2C1F330A3293DA6068E6A23866D063D6DCB",
       "nickname": "arecoque1",
       "observed_bandwidth": 35247380,
-      "exit_probability": 0.00085787737,
-      "score": 30237.9296537906,
+      "exit_probability": 0.00085789844,
+      "score": 30238.672316087202,
       "flags": [
         "Exit",
         "Fast",
@@ -2349,45 +2349,11 @@
       "rank": 46
     },
     {
-      "fingerprint": "0CBEF570991A5E2BEC02CE3E74909DA0A48BCC89",
-      "nickname": "Capofigb900",
-      "observed_bandwidth": 40047480,
-      "exit_probability": 0.00074598036,
-      "score": 29874.633547492802,
-      "flags": [
-        "Exit",
-        "Fast",
-        "Guard",
-        "HSDir",
-        "Running",
-        "Stable",
-        "V2Dir",
-        "Valid"
-      ],
-      "version": "0.4.9.11",
-      "as_number": "AS200651",
-      "as_name": "FlokiNET ehf",
-      "country": "RO",
-      "exit_policy_summary": {
-        "accept": [
-          "20-21",
-          "53",
-          "80",
-          "110",
-          "143",
-          "443",
-          "873",
-          "1194"
-        ]
-      },
-      "rank": 47
-    },
-    {
       "fingerprint": "11FECE9FB4FC80F7854CE1F7D67F7C5706ECCECE",
       "nickname": "Nasus",
       "observed_bandwidth": 40696461,
-      "exit_probability": 0.00072111434,
-      "score": 29346.801614350738,
+      "exit_probability": 0.00072113203,
+      "score": 29347.52153474583,
       "flags": [
         "Exit",
         "Fast",
@@ -2413,14 +2379,14 @@
           "6881-6999"
         ]
       },
-      "rank": 48
+      "rank": 47
     },
     {
       "fingerprint": "611726E3DFC01866EDFB35266DF387151DD2BA8A",
       "nickname": "tomino",
       "observed_bandwidth": 38696364,
-      "exit_probability": 0.00074598036,
-      "score": 28866.72754741104,
+      "exit_probability": 0.00074599864,
+      "score": 28867.434916944963,
       "flags": [
         "Exit",
         "Fast",
@@ -2440,14 +2406,14 @@
           "25"
         ]
       },
-      "rank": 49
+      "rank": 48
     },
     {
       "fingerprint": "16D3252B519861248FDEABE05A6F3B97BC510557",
       "nickname": "arecoque8",
       "observed_bandwidth": 34144093,
-      "exit_probability": 0.0008330114,
-      "score": 28442.418711660197,
+      "exit_probability": 0.00083303184,
+      "score": 28443.11661692112,
       "flags": [
         "Exit",
         "Fast",
@@ -2534,14 +2500,48 @@
           "64738"
         ]
       },
+      "rank": 49
+    },
+    {
+      "fingerprint": "0CBEF570991A5E2BEC02CE3E74909DA0A48BCC89",
+      "nickname": "Capofigb900",
+      "observed_bandwidth": 40047480,
+      "exit_probability": 0.0007086987,
+      "score": 28381.597014276,
+      "flags": [
+        "Exit",
+        "Fast",
+        "Guard",
+        "HSDir",
+        "Running",
+        "Stable",
+        "V2Dir",
+        "Valid"
+      ],
+      "version": "0.4.9.11",
+      "as_number": "AS200651",
+      "as_name": "FlokiNET ehf",
+      "country": "RO",
+      "exit_policy_summary": {
+        "accept": [
+          "20-21",
+          "53",
+          "80",
+          "110",
+          "143",
+          "443",
+          "873",
+          "1194"
+        ]
+      },
       "rank": 50
     },
     {
       "fingerprint": "DF03FD7C4D8C47EFB81A570BA9FE2F8482ADFB25",
       "nickname": "Mundo",
       "observed_bandwidth": 39590507,
-      "exit_probability": 0.0006962483,
-      "score": 27564.8231948881,
+      "exit_probability": 0.00069626543,
+      "score": 27565.50138027301,
       "flags": [
         "Exit",
         "Fast",
@@ -2574,8 +2574,8 @@
       "fingerprint": "987CFC56FD7BE2B940B91D087C88F82386453663",
       "nickname": "ClubPhantom",
       "observed_bandwidth": 39504287,
-      "exit_probability": 0.0006962483,
-      "score": 27504.7926664621,
+      "exit_probability": 0.00069626543,
+      "score": 27505.46937489841,
       "flags": [
         "Exit",
         "Fast",
@@ -2662,8 +2662,8 @@
       "fingerprint": "C257FFF75C43B6F83063D9549EF84C48158F5E24",
       "nickname": "xnodeteste",
       "observed_bandwidth": 37330894,
-      "exit_probability": 0.0007335473,
-      "score": 27383.9765002862,
+      "exit_probability": 0.00073356536,
+      "score": 27384.65069623184,
       "flags": [
         "Exit",
         "Fast",
@@ -2756,8 +2756,8 @@
       "fingerprint": "DA9E64C4E9A41ABD1A1B9CC907E75104332D05ED",
       "nickname": "MixSOFRelay",
       "observed_bandwidth": 40605601,
-      "exit_probability": 0.0006465163,
-      "score": 26252.182917796297,
+      "exit_probability": 0.00064653216,
+      "score": 26252.82692262816,
       "flags": [
         "Exit",
         "Fast",
@@ -2796,8 +2796,8 @@
       "fingerprint": "5D9D80195162D7D77506EAF768F00F70A51CD191",
       "nickname": "lunar1",
       "observed_bandwidth": 30746561,
-      "exit_probability": 0.0008081454,
-      "score": 24847.6918379694,
+      "exit_probability": 0.0008081652,
+      "score": 24848.3006198772,
       "flags": [
         "Exit",
         "Fast",
@@ -2891,8 +2891,8 @@
       "fingerprint": "38AA2CFEB4CE391699274DEDCD8C3BA2B313CC63",
       "nickname": "Runaz4",
       "observed_bandwidth": 31254528,
-      "exit_probability": 0.0007708463,
-      "score": 24092.4372670464,
+      "exit_probability": 0.0007708653,
+      "score": 24093.0311030784,
       "flags": [
         "Exit",
         "Fast",
@@ -2937,8 +2937,8 @@
       "fingerprint": "411361FDBEE704CEE86BF599257E117BC1F7063B",
       "nickname": "Truck",
       "observed_bandwidth": 35206596,
-      "exit_probability": 0.00068381533,
-      "score": 24074.81006191668,
+      "exit_probability": 0.0006838321,
+      "score": 24075.400476531602,
       "flags": [
         "Exit",
         "Fast",
@@ -3032,8 +3032,8 @@
       "fingerprint": "FB3797AD40E5557003E27377A10DFEE275925238",
       "nickname": "ST4RK",
       "observed_bandwidth": 33955594,
-      "exit_probability": 0.0007086813,
-      "score": 24063.6944981922,
+      "exit_probability": 0.0007086987,
+      "score": 24064.285325527802,
       "flags": [
         "Exit",
         "Fast",
@@ -3108,8 +3108,8 @@
       "fingerprint": "3791D12AFD71DFE3BF643BFF3D9A2B739D160E19",
       "nickname": "Aatrox",
       "observed_bandwidth": 35121886,
-      "exit_probability": 0.00068381533,
-      "score": 24016.88406531238,
+      "exit_probability": 0.0006838321,
+      "score": 24017.473059340602,
       "flags": [
         "Exit",
         "Fast",
@@ -3144,8 +3144,8 @@
       "fingerprint": "51AE5656C81CD417479253A6363A123A007A2233",
       "nickname": "mycontribution",
       "observed_bandwidth": 33129233,
-      "exit_probability": 0.0006589493,
-      "score": 21830.4848948869,
+      "exit_probability": 0.0006589655,
+      "score": 21831.0215884615,
       "flags": [
         "Exit",
         "Fast",
@@ -3203,8 +3203,8 @@
       "fingerprint": "7265075D62051D8125661309062B92AE136BB216",
       "nickname": "baronCV3",
       "observed_bandwidth": 33955439,
-      "exit_probability": 0.0006216503,
-      "score": 21108.408840981698,
+      "exit_probability": 0.00062166556,
+      "score": 21108.92700098084,
       "flags": [
         "Exit",
         "Fast",
@@ -3238,8 +3238,8 @@
       "fingerprint": "CD5EF91C6E7B5885BA28A9D252908D2A214BE4A3",
       "nickname": "juniper",
       "observed_bandwidth": 29801760,
-      "exit_probability": 0.0006713823,
-      "score": 20008.374172847998,
+      "exit_probability": 0.00067139877,
+      "score": 20008.8650078352,
       "flags": [
         "Exit",
         "Fast",
@@ -3273,8 +3273,8 @@
       "fingerprint": "957042331226A0C073C6EE742A97028EDB54CD3F",
       "nickname": "ExitsAintEZ",
       "observed_bandwidth": 29211966,
-      "exit_probability": 0.0006713823,
-      "score": 19612.3969206018,
+      "exit_probability": 0.00067139877,
+      "score": 19612.87804168182,
       "flags": [
         "Exit",
         "Fast",
@@ -3364,9 +3364,9 @@
     {
       "fingerprint": "FBFB46FEF809D5876E8CD838BA547B7486924D13",
       "nickname": "Swain",
-      "observed_bandwidth": 33522613,
-      "exit_probability": 0.00054705224,
-      "score": 18338.62053230312,
+      "observed_bandwidth": 32920803,
+      "exit_probability": 0.0005470657,
+      "score": 18009.8421377571,
       "flags": [
         "Exit",
         "Fast",
@@ -3399,8 +3399,8 @@
       "fingerprint": "40BDA0C499047C1C55D177C4EC8A3A12856EF7F6",
       "nickname": "quartz",
       "observed_bandwidth": 28235172,
-      "exit_probability": 0.0006216503,
-      "score": 17552.4031443516,
+      "exit_probability": 0.00062166556,
+      "score": 17552.83401307632,
       "flags": [
         "Exit",
         "Fast",
@@ -3434,8 +3434,8 @@
       "fingerprint": "CC3113E6D50D2CC7A1CAC94624DD2D6C0021F56F",
       "nickname": "taxburrow",
       "observed_bandwidth": 31767110,
-      "exit_probability": 0.00054705224,
-      "score": 17378.2686838264,
+      "exit_probability": 0.0005470657,
+      "score": 17378.696269127002,
       "flags": [
         "Exit",
         "Fast",
@@ -3518,8 +3518,8 @@
       "fingerprint": "563ABE0DC2389511C4FCEA47843D35C6490C77EF",
       "nickname": "keithmckenzie",
       "observed_bandwidth": 32026450,
-      "exit_probability": 0.00050975324,
-      "score": 16325.586653198,
+      "exit_probability": 0.00050976576,
+      "score": 16325.987624352001,
       "flags": [
         "Exit",
         "Fast",
@@ -3554,8 +3554,8 @@
       "fingerprint": "3FFBC41C659021F89A52E3E0204B25BA4CC0FCB9",
       "nickname": "DFRI16",
       "observed_bandwidth": 29622272,
-      "exit_probability": 0.00053461926,
-      "score": 15836.63713615872,
+      "exit_probability": 0.00053463236,
+      "score": 15837.025187921921,
       "flags": [
         "Exit",
         "Fast",
@@ -3640,8 +3640,8 @@
       "fingerprint": "578E007E5E4535FBFEF7758D8587B07B4C8C5D06",
       "nickname": "marylou1",
       "observed_bandwidth": 26298406,
-      "exit_probability": 0.0005221862,
-      "score": 13732.6646951972,
+      "exit_probability": 0.000522199,
+      "score": 13733.001314793999,
       "flags": [
         "Exit",
         "Fast",
@@ -3735,8 +3735,8 @@
       "fingerprint": "55C7E10033F0E2E5F1D2838530CFB9B04D4F3B15",
       "nickname": "DFRI30",
       "observed_bandwidth": 26261504,
-      "exit_probability": 0.00050975324,
-      "score": 13386.88675127296,
+      "exit_probability": 0.00050976576,
+      "score": 13387.215545303041,
       "flags": [
         "Exit",
         "Fast",
@@ -3821,8 +3821,8 @@
       "fingerprint": "BE520F7DE66EE43754B4E3C72E7031D591FF0257",
       "nickname": "DFRI29",
       "observed_bandwidth": 26695680,
-      "exit_probability": 0.0004973202,
-      "score": 13276.300916735998,
+      "exit_probability": 0.0004973324,
+      "score": 13276.626604031999,
       "flags": [
         "Exit",
         "Fast",
@@ -3907,8 +3907,8 @@
       "fingerprint": "BFF8AE91EA09B2207432CA4C60E449F3516E7C3D",
       "nickname": "frostlightfoot",
       "observed_bandwidth": 26415320,
-      "exit_probability": 0.0004973202,
-      "score": 13136.872225463998,
+      "exit_probability": 0.0004973324,
+      "score": 13137.194492368,
       "flags": [
         "Exit",
         "Fast",
@@ -3998,8 +3998,8 @@
       "fingerprint": "CA8782023929FE9A5FED2B03C2C88C4885FB4B0D",
       "nickname": "happypaws",
       "observed_bandwidth": 26092609,
-      "exit_probability": 0.0004973202,
-      "score": 12976.3815264018,
+      "exit_probability": 0.0004973324,
+      "score": 12976.6998562316,
       "flags": [
         "Exit",
         "Fast",
@@ -4090,8 +4090,8 @@
       "fingerprint": "2EDAC5284797FCC5EE788FA93A35E1672C323EB7",
       "nickname": "Runaz2",
       "observed_bandwidth": 25363456,
-      "exit_probability": 0.0004973202,
-      "score": 12613.759010611198,
+      "exit_probability": 0.0004973324,
+      "score": 12614.068444774399,
       "flags": [
         "Exit",
         "Fast",
@@ -4136,8 +4136,8 @@
       "fingerprint": "D06D6F8D57C70E59FF34668E856B4A6E39D60E65",
       "nickname": "BringBackSilkRo",
       "observed_bandwidth": 25855292,
-      "exit_probability": 0.0004724542,
-      "score": 12215.4412976264,
+      "exit_probability": 0.00047246582,
+      "score": 12215.74173611944,
       "flags": [
         "Exit",
         "Fast",
@@ -4164,8 +4164,8 @@
       "fingerprint": "7D975EF026FB84FB87D377B9E905A51E1B16E8EA",
       "nickname": "Resilient",
       "observed_bandwidth": 24734319,
-      "exit_probability": 0.00044758822,
-      "score": 11070.78981412218,
+      "exit_probability": 0.0004475992,
+      "score": 11071.0613969448,
       "flags": [
         "Exit",
         "Fast",
@@ -4194,106 +4194,11 @@
       "rank": 76
     },
     {
-      "fingerprint": "233104614F065DFCD25FD8F6ACF40C3C3F584AC4",
-      "nickname": "BodyWork",
-      "observed_bandwidth": 22423041,
-      "exit_probability": 0.0004724542,
-      "score": 10593.859897222199,
-      "flags": [
-        "Exit",
-        "Fast",
-        "Guard",
-        "HSDir",
-        "Running",
-        "Stable",
-        "V2Dir",
-        "Valid"
-      ],
-      "version": "0.4.9.8",
-      "as_number": "AS30893",
-      "as_name": "No ACK Group Holding AB",
-      "country": "SE",
-      "exit_policy_summary": {
-        "accept": [
-          "20-23",
-          "43",
-          "53",
-          "79-81",
-          "88",
-          "110",
-          "143",
-          "194",
-          "220",
-          "389",
-          "443",
-          "464-465",
-          "531",
-          "543-544",
-          "554",
-          "563",
-          "587",
-          "636",
-          "706",
-          "749",
-          "873",
-          "902-904",
-          "981",
-          "989-995",
-          "1194",
-          "1220",
-          "1293",
-          "1500",
-          "1533",
-          "1677",
-          "1723",
-          "1755",
-          "1863",
-          "2082-2083",
-          "2086-2087",
-          "2095-2096",
-          "2102-2104",
-          "3128",
-          "3389",
-          "3690",
-          "4321",
-          "4643",
-          "5050",
-          "5190",
-          "5222-5223",
-          "5228",
-          "5900",
-          "6660-6669",
-          "6679",
-          "6697",
-          "8000",
-          "8008",
-          "8074",
-          "8080",
-          "8082",
-          "8087-8088",
-          "8232-8233",
-          "8332-8333",
-          "8443",
-          "8888",
-          "9418",
-          "9999-10000",
-          "11371",
-          "18080-18081",
-          "18089",
-          "19294",
-          "19638",
-          "50002",
-          "64738"
-        ]
-      },
-      "rank": 77
-    },
-    {
       "fingerprint": "14AE2154A26F1D42C3C3BEDC10D05FDD9F8545BB",
       "nickname": "freeasf",
       "observed_bandwidth": 26004180,
-      "exit_probability": 0.00038542316,
-      "score": 10022.6132288088,
+      "exit_probability": 0.00038543265,
+      "score": 10022.860008477,
       "flags": [
         "Exit",
         "Fast",
@@ -4369,14 +4274,14 @@
           "64738"
         ]
       },
-      "rank": 78
+      "rank": 77
     },
     {
       "fingerprint": "77299CB6688C4ACE0FEE06CDC8EC4C922978C7FF",
       "nickname": "TorExitVIF",
       "observed_bandwidth": 29502464,
-      "exit_probability": 0.00033569115,
-      "score": 9903.7160679936,
+      "exit_probability": 0.00033569938,
+      "score": 9903.95887327232,
       "flags": [
         "Exit",
         "Fast",
@@ -4463,14 +4368,14 @@
           "64738"
         ]
       },
-      "rank": 79
+      "rank": 78
     },
     {
       "fingerprint": "5D3A678361C142FE0B1F648B60972E0E50503B8A",
       "nickname": "youdontknowwhoiam",
       "observed_bandwidth": 22312243,
-      "exit_probability": 0.00039785617,
-      "score": 8877.06354408931,
+      "exit_probability": 0.00039786595,
+      "score": 8877.281757825851,
       "flags": [
         "Exit",
         "Fast",
@@ -4490,14 +4395,14 @@
           "1-65535"
         ]
       },
-      "rank": 80
+      "rank": 79
     },
     {
       "fingerprint": "577314A6CDF478E61C86085BFDAA05A1A8247CCC",
       "nickname": "Europa",
       "observed_bandwidth": 24763184,
-      "exit_probability": 0.00032325814,
-      "score": 8004.9008003177605,
+      "exit_probability": 0.00032326608,
+      "score": 8005.09741999872,
       "flags": [
         "Exit",
         "Fast",
@@ -4517,14 +4422,14 @@
           "25"
         ]
       },
-      "rank": 81
+      "rank": 80
     },
     {
       "fingerprint": "EA60461CA985CF6A8C5D32A7DFA4AA4811AFCB55",
       "nickname": "Europa",
       "observed_bandwidth": 24314880,
-      "exit_probability": 0.00032325814,
-      "score": 7859.982883123201,
+      "exit_probability": 0.00032326608,
+      "score": 7860.1759432704,
       "flags": [
         "Exit",
         "Fast",
@@ -4553,14 +4458,14 @@
           "11371"
         ]
       },
-      "rank": 82
+      "rank": 81
     },
     {
       "fingerprint": "CA89D91D4F56616729EA545B2FE5E7FFECF897CC",
       "nickname": "Modgud",
       "observed_bandwidth": 20258372,
-      "exit_probability": 0.00038542316,
-      "score": 7808.04575269552,
+      "exit_probability": 0.00038543265,
+      "score": 7808.2380046458,
       "flags": [
         "Exit",
         "Fast",
@@ -4590,14 +4495,14 @@
           "51413"
         ]
       },
-      "rank": 83
+      "rank": 82
     },
     {
       "fingerprint": "F529A7D3F514F6DE4EC00389A36E7E4B521D3D72",
       "nickname": "verstappen",
       "observed_bandwidth": 20761875,
-      "exit_probability": 0.00034812416,
-      "score": 7227.7102944,
+      "exit_probability": 0.00034813271,
+      "score": 7227.88780843125,
       "flags": [
         "Exit",
         "Fast",
@@ -4683,14 +4588,14 @@
           "64738"
         ]
       },
-      "rank": 84
+      "rank": 83
     },
     {
       "fingerprint": "27FF3E6979EF6570B9EB3B53B11964FE08F36F19",
       "nickname": "DXV7520",
       "observed_bandwidth": 19845120,
-      "exit_probability": 0.00034812416,
-      "score": 6908.565730099201,
+      "exit_probability": 0.00034813271,
+      "score": 6908.7354058752,
       "flags": [
         "Exit",
         "Fast",
@@ -4710,14 +4615,14 @@
           "25"
         ]
       },
-      "rank": 85
+      "rank": 84
     },
     {
       "fingerprint": "7BE9E2EF2BB41BB662D9A3CD68289B9E3DBF8A08",
       "nickname": "WYSWYG",
       "observed_bandwidth": 21234029,
-      "exit_probability": 0.00028595913,
-      "score": 6072.06445923477,
+      "exit_probability": 0.00028596615,
+      "score": 6072.213522118351,
       "flags": [
         "Exit",
         "Fast",
@@ -4746,14 +4651,14 @@
           "6881-6999"
         ]
       },
-      "rank": 86
+      "rank": 85
     },
     {
       "fingerprint": "C2041A1CE9FDFDB13572D946A3055310FD48A595",
       "nickname": "DXV7520",
       "observed_bandwidth": 19641344,
-      "exit_probability": 0.00029839214,
-      "score": 5860.82266863616,
+      "exit_probability": 0.00029839945,
+      "score": 5860.9662468608,
       "flags": [
         "Exit",
         "Fast",
@@ -4773,14 +4678,14 @@
           "25"
         ]
       },
-      "rank": 87
+      "rank": 86
     },
     {
       "fingerprint": "0B3A94FDDF29FB80FB7B3CC62BDAEB224C104A8B",
       "nickname": "j1ke9f",
       "observed_bandwidth": 18108162,
-      "exit_probability": 0.00031082515,
-      "score": 5628.4721698743,
+      "exit_probability": 0.00031083278,
+      "score": 5628.61033515036,
       "flags": [
         "Exit",
         "Fast",
@@ -4802,14 +4707,14 @@
           "587"
         ]
       },
-      "rank": 88
+      "rank": 87
     },
     {
       "fingerprint": "92A36F993AB879FBCA1A75A839F17724B7D081FE",
       "nickname": "CavEmpt",
       "observed_bandwidth": 18548276,
-      "exit_probability": 0.00029839214,
-      "score": 5534.65976895064,
+      "exit_probability": 0.00029839945,
+      "score": 5534.795356848201,
       "flags": [
         "Exit",
         "Fast",
@@ -4890,14 +4795,14 @@
           "64738"
         ]
       },
-      "rank": 89
+      "rank": 88
     },
     {
       "fingerprint": "1137AB1F84EC2D52DFB1915717F14FF1A10EB392",
       "nickname": "giovanna",
       "observed_bandwidth": 18896790,
-      "exit_probability": 0.00028595913,
-      "score": 5403.7096281927,
+      "exit_probability": 0.00028596615,
+      "score": 5403.8422836585005,
       "flags": [
         "Exit",
         "Fast",
@@ -4938,14 +4843,14 @@
           "64738"
         ]
       },
-      "rank": 90
+      "rank": 89
     },
     {
       "fingerprint": "AA7CB24DFEB70C4988116C5A07234DCD4A906E3A",
       "nickname": "LocalsOnly",
       "observed_bandwidth": 18984754,
-      "exit_probability": 0.00027352612,
-      "score": 5192.82610077448,
+      "exit_probability": 0.00027353285,
+      "score": 5192.9538681689,
       "flags": [
         "Exit",
         "Fast",
@@ -5021,14 +4926,14 @@
           "64738"
         ]
       },
-      "rank": 91
+      "rank": 90
     },
     {
       "fingerprint": "22380DA42EC05225A9B50703CE63D3DF4C869155",
       "nickname": "CSTLLNODE3",
       "observed_bandwidth": 19343951,
-      "exit_probability": 0.0002610931,
-      "score": 5050.5721328381,
+      "exit_probability": 0.0002610995,
+      "score": 5050.6959341245,
       "flags": [
         "Exit",
         "Fast",
@@ -5057,14 +4962,14 @@
           "6881-6999"
         ]
       },
-      "rank": 92
+      "rank": 91
     },
     {
       "fingerprint": "B8CE72588C2314C6513BF4B3817856A4EB314F6D",
       "nickname": "Mewse",
       "observed_bandwidth": 16890207,
-      "exit_probability": 0.00029839214,
-      "score": 5039.90501177298,
+      "exit_probability": 0.00029839945,
+      "score": 5040.02847918615,
       "flags": [
         "Exit",
         "Fast",
@@ -5143,14 +5048,14 @@
           "64738"
         ]
       },
-      "rank": 93
+      "rank": 92
     },
     {
       "fingerprint": "44B463F8DC2D257C651876B88D76B88B2B338799",
       "nickname": "AgronaBraxton",
       "observed_bandwidth": 17385121,
-      "exit_probability": 0.00028595913,
-      "score": 4971.43407610473,
+      "exit_probability": 0.00028596615,
+      "score": 4971.55611965415,
       "flags": [
         "Exit",
         "Fast",
@@ -5237,14 +5142,14 @@
           "64738"
         ]
       },
-      "rank": 94
+      "rank": 93
     },
     {
       "fingerprint": "BCEDF6C193AA687AE471B8A22EBF6BC57C2D285E",
       "nickname": "gurgle",
       "observed_bandwidth": 21900779,
-      "exit_probability": 0.00022379411,
-      "score": 4901.26534461169,
+      "exit_probability": 0.0002237996,
+      "score": 4901.3855798884,
       "flags": [
         "Exit",
         "Fast",
@@ -5325,14 +5230,14 @@
           "19638"
         ]
       },
-      "rank": 95
+      "rank": 94
     },
     {
       "fingerprint": "742091486D04734C57D97BCEFB53D22ED0B77881",
       "nickname": "effiorgoulu",
       "observed_bandwidth": 16606200,
-      "exit_probability": 0.00028595913,
-      "score": 4748.694504606,
+      "exit_probability": 0.00028596615,
+      "score": 4748.81108013,
       "flags": [
         "Exit",
         "Fast",
@@ -5417,14 +5322,14 @@
           "64738"
         ]
       },
-      "rank": 96
+      "rank": 95
     },
     {
       "fingerprint": "61E4AFF2B1DEDDE340BBEA099A8CE4795D0DC8D8",
       "nickname": "schreech",
       "observed_bandwidth": 16260589,
-      "exit_probability": 0.00028595913,
-      "score": 4649.863883727569,
+      "exit_probability": 0.00028596615,
+      "score": 4649.97803306235,
       "flags": [
         "Exit",
         "Fast",
@@ -5511,14 +5416,106 @@
           "64738"
         ]
       },
-      "rank": 97
+      "rank": 96
     },
     {
       "fingerprint": "21C0C9CA51337A8593A0EF521121D4ABB4DEB662",
       "nickname": "iworkbederdrunk",
       "observed_bandwidth": 14351618,
-      "exit_probability": 0.00028595913,
-      "score": 4103.97619737234,
+      "exit_probability": 0.00028596615,
+      "score": 4104.076945730701,
+      "flags": [
+        "Exit",
+        "Fast",
+        "Guard",
+        "HSDir",
+        "Running",
+        "Stable",
+        "V2Dir",
+        "Valid"
+      ],
+      "version": "0.4.9.18",
+      "as_number": "AS399820",
+      "as_name": "SPARKED HOST LLC",
+      "country": "US",
+      "exit_policy_summary": {
+        "accept": [
+          "20-23",
+          "43",
+          "53",
+          "79-81",
+          "88",
+          "110",
+          "143",
+          "194",
+          "220",
+          "389",
+          "443",
+          "464-465",
+          "531",
+          "543-544",
+          "554",
+          "563",
+          "587",
+          "636",
+          "706",
+          "749",
+          "873",
+          "902-904",
+          "981",
+          "989-995",
+          "1194",
+          "1220",
+          "1293",
+          "1500",
+          "1533",
+          "1677",
+          "1723",
+          "1755",
+          "1863",
+          "2082-2083",
+          "2086-2087",
+          "2095-2096",
+          "2102-2104",
+          "3128",
+          "3389",
+          "3690",
+          "4321",
+          "4643",
+          "5050",
+          "5190",
+          "5222-5223",
+          "5228",
+          "5900",
+          "6660-6669",
+          "6679",
+          "6697",
+          "8000",
+          "8008",
+          "8074",
+          "8080",
+          "8082",
+          "8087-8088",
+          "8332-8333",
+          "8443",
+          "8888",
+          "9418",
+          "9999-10000",
+          "11371",
+          "19294",
+          "19638",
+          "50002",
+          "64738"
+        ]
+      },
+      "rank": 97
+    },
+    {
+      "fingerprint": "4E0E420F3EF1765844020F75EC1E4796EB0C84CD",
+      "nickname": "PIZZAGATEcentral",
+      "observed_bandwidth": 14692244,
+      "exit_probability": 0.00027353285,
+      "score": 4018.8113742154,
       "flags": [
         "Exit",
         "Fast",
@@ -5606,103 +5603,11 @@
       "rank": 98
     },
     {
-      "fingerprint": "4E0E420F3EF1765844020F75EC1E4796EB0C84CD",
-      "nickname": "PIZZAGATEcentral",
-      "observed_bandwidth": 14692244,
-      "exit_probability": 0.00027352612,
-      "score": 4018.71249541328,
-      "flags": [
-        "Exit",
-        "Fast",
-        "Guard",
-        "HSDir",
-        "Running",
-        "Stable",
-        "V2Dir",
-        "Valid"
-      ],
-      "version": "0.4.9.18",
-      "as_number": "AS399820",
-      "as_name": "SPARKED HOST LLC",
-      "country": "US",
-      "exit_policy_summary": {
-        "accept": [
-          "20-23",
-          "43",
-          "53",
-          "79-81",
-          "88",
-          "110",
-          "143",
-          "194",
-          "220",
-          "389",
-          "443",
-          "464-465",
-          "531",
-          "543-544",
-          "554",
-          "563",
-          "587",
-          "636",
-          "706",
-          "749",
-          "873",
-          "902-904",
-          "981",
-          "989-995",
-          "1194",
-          "1220",
-          "1293",
-          "1500",
-          "1533",
-          "1677",
-          "1723",
-          "1755",
-          "1863",
-          "2082-2083",
-          "2086-2087",
-          "2095-2096",
-          "2102-2104",
-          "3128",
-          "3389",
-          "3690",
-          "4321",
-          "4643",
-          "5050",
-          "5190",
-          "5222-5223",
-          "5228",
-          "5900",
-          "6660-6669",
-          "6679",
-          "6697",
-          "8000",
-          "8008",
-          "8074",
-          "8080",
-          "8082",
-          "8087-8088",
-          "8332-8333",
-          "8443",
-          "8888",
-          "9418",
-          "9999-10000",
-          "11371",
-          "19294",
-          "19638",
-          "50002",
-          "64738"
-        ]
-      },
-      "rank": 99
-    },
-    {
       "fingerprint": "5767AD23472DEFAF0F684CA1D677F220AED0FDA9",
       "nickname": "struggleBus",
       "observed_bandwidth": 16787647,
-      "exit_probability": 0.0002362271,
-      "score": 3965.6971666337,
+      "exit_probability": 0.00023623291,
+      "score": 3965.79470286277,
       "flags": [
         "Exit",
         "Fast",
@@ -5770,6 +5675,100 @@
           "8888",
           "9418",
           "10000",
+          "11371",
+          "19294",
+          "19638",
+          "50002",
+          "64738"
+        ]
+      },
+      "rank": 99
+    },
+    {
+      "fingerprint": "D0CAA33153AACC69D54D6A318592E1F05DF5213A",
+      "nickname": "ZackMorris",
+      "observed_bandwidth": 14714566,
+      "exit_probability": 0.0002486662,
+      "score": 3659.0152118692,
+      "flags": [
+        "Exit",
+        "Fast",
+        "Guard",
+        "HSDir",
+        "Running",
+        "Stable",
+        "V2Dir",
+        "Valid"
+      ],
+      "version": "0.4.9.18",
+      "as_number": "AS212508",
+      "as_name": "Lowhosting services of Davide Gennari",
+      "country": "IT",
+      "exit_policy_summary": {
+        "accept": [
+          "20-23",
+          "43",
+          "53",
+          "79-81",
+          "88",
+          "110",
+          "143",
+          "194",
+          "220",
+          "389",
+          "443",
+          "464-465",
+          "531",
+          "543-544",
+          "554",
+          "563",
+          "587",
+          "636",
+          "706",
+          "749",
+          "853",
+          "873",
+          "902-904",
+          "981",
+          "989-995",
+          "1194",
+          "1220",
+          "1293",
+          "1500",
+          "1533",
+          "1677",
+          "1723",
+          "1755",
+          "1863",
+          "2082-2083",
+          "2086-2087",
+          "2095-2096",
+          "2102-2104",
+          "3128",
+          "3389",
+          "3690",
+          "4321",
+          "4643",
+          "5050",
+          "5190",
+          "5222-5223",
+          "5228",
+          "5900",
+          "6660-6669",
+          "6679",
+          "6697",
+          "8000",
+          "8008",
+          "8074",
+          "8080",
+          "8082",
+          "8087-8088",
+          "8232-8233",
+          "8332-8333",
+          "8443",
+          "8888",
+          "9418",
+          "9999-10000",
           "11371",
           "19294",
           "19638",
